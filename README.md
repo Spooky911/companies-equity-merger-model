@@ -1,4 +1,4 @@
-# Merger Model
+# Companies Equity Merger Model
 
 I built this as a self-directed portfolio project to test an acquisition model using historical company financial statements. The workbook is a **simulation of a hypothetical Microsoft acquisition of PayPal** on a calendar-year 2022 baseline. The offer, funding mix, purchase accounting adjustments, and cost synergies are illustrative assumptions.
 
